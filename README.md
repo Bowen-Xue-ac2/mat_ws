@@ -1,4 +1,4 @@
-# UCI Online Retail empirical study
+# Online Retail empirical study
 
 This study uses purchase records to estimate behavioral segments and posterior membership. It contains the empirical analysis code, published reports, figures, and aggregate tables.
 
