@@ -1,0 +1,7 @@
+/data/
+/results/prepared/
+/results/matlab_parity_input.mat
+/results/tables/customer_features.csv
+/results/tables/*_assignments.csv
+/results/tables/*_membership.csv
+__pycache__/

@@ -1,0 +1,9 @@
+disposition,rows,pct_raw
+retained_identified_purchase,391153,72.1805690623
+missing_or_invalid_customer_id,131387,24.2452146025
+cancellation_invoice,9251,1.7071131869
+exact_duplicate_repeat,5268,0.972118935098
+non_merchandise_or_unverified_stock_code,2354,0.434390275858
+negative_quantity_other,1336,0.246535857496
+zero_unit_price,1157,0.21350448138
+nonstandard_invoice,3,0.000553598482402

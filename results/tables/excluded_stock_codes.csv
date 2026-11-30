@@ -1,0 +1,16 @@
+StockCode,rows,sample_description
+POST,1256,POSTAGE
+DOT,710,DOTCOM POSTAGE
+M,572,Manual
+C2,144,CARRIAGE
+D,77,Discount
+S,63,SAMPLES
+BANK CHARGES,37,Bank Charges
+AMAZONFEE,34,AMAZON FEE
+CRUK,16,CRUK Commission
+GIFT_0001_20,10,Dotcomgiftshop Gift Voucher £20.00
+GIFT_0001_10,9,Dotcomgiftshop Gift Voucher £10.00
+GIFT_0001_30,8,Dotcomgiftshop Gift Voucher £30.00
+GIFT_0001_50,4,Dotcomgiftshop Gift Voucher £50.00
+B,3,Adjust bad debt
+GIFT_0001_40,3,Dotcomgiftshop Gift Voucher £40.00

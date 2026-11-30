@@ -1,0 +1,39 @@
+Country,records,cancellation_lines,goods_return_lines
+Australia,1258,74,73
+Austria,401,3,3
+Bahrain,19,1,1
+Belgium,2069,38,36
+Brazil,32,0,0
+Canada,151,0,0
+Channel Islands,757,10,9
+Cyprus,611,8,7
+Czech Republic,30,5,4
+Denmark,389,9,8
+EIRE,8184,301,291
+European Community,61,1,1
+Finland,695,10,6
+France,8541,148,133
+Germany,9480,453,437
+Greece,146,1,0
+Hong Kong,284,4,1
+Iceland,182,0,0
+Israel,294,2,2
+Italy,803,45,42
+Japan,358,37,34
+Lebanon,45,0,0
+Lithuania,35,0,0
+Malta,127,15,14
+Netherlands,2371,8,4
+Norway,1086,14,11
+Poland,341,11,11
+Portugal,1510,18,11
+RSA,58,0,0
+Saudi Arabia,10,1,1
+Singapore,229,7,0
+Spain,2528,48,45
+Sweden,461,11,9
+Switzerland,1994,35,33
+USA,291,112,112
+United Arab Emirates,68,0,0
+United Kingdom,490300,7821,7329
+Unspecified,442,0,0

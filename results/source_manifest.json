@@ -1,0 +1,43 @@
+{
+  "citation": "Chen, D. (2015). Online Retail [Dataset]. UCI Machine Learning Repository.",
+  "dataset_id": 352,
+  "doi": "10.24432/C5BW33",
+  "catalog": "https://archive.ics.uci.edu/dataset/352/online+retail",
+  "download_url": "https://archive.ics.uci.edu/static/public/352/online+retail.zip",
+  "download_route": "Download link clicked in existing signed-in UCI ego-browser session",
+  "retrieved_date_local": "2026-11-30",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_version": "UCI catalog record donated 2015-11-05; no release number displayed",
+  "archive_member_timestamp": [
+    2023,
+    5,
+    22,
+    15,
+    20,
+    26
+  ],
+  "archive_member_crc32": "911c7ee5",
+  "sha256": {
+    "online+retail.zip": "f5385cbb54bbebf7196389109c6b0621faab0c304e3702548165e71c84aede8b",
+    "Online Retail.xlsx": "43465a06f2ccf7c8b5bd2892bc7defb52f97487934fe93b16ae4c3936424676d"
+  },
+  "bytes": {
+    "online+retail.zip": 23715478,
+    "Online Retail.xlsx": 23715344
+  },
+  "workbook_sheet": "Online Retail",
+  "rows": 541909,
+  "columns": [
+    "InvoiceNo",
+    "StockCode",
+    "Description",
+    "Quantity",
+    "InvoiceDate",
+    "UnitPrice",
+    "CustomerID",
+    "Country"
+  ],
+  "first_transaction": "2010-12-01 08:26:00",
+  "last_transaction": "2011-12-09 12:50:00"
+}

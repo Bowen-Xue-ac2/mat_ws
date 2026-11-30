@@ -1,0 +1,43 @@
+{
+  "python": "3.12.10",
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "scipy": "1.18.1",
+  "scikit_learn": "1.9.1",
+  "seed": 352,
+  "grid_starts": 4,
+  "final_starts": 16,
+  "bootstrap_replicates": 30,
+  "primary_rank_weights": {
+    "bic": [
+      0.25,
+      true
+    ],
+    "aic": [
+      0.1,
+      true
+    ],
+    "holdout_loglik": [
+      0.25,
+      false
+    ],
+    "silhouette": [
+      0.2,
+      false
+    ],
+    "davies_bouldin": [
+      0.1,
+      true
+    ],
+    "calinski_harabasz": [
+      0.1,
+      false
+    ]
+  },
+  "grid_k_limits": [
+    8,
+    12,
+    16,
+    20
+  ]
+}

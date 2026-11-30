@@ -1,0 +1,3 @@
+treatment,purchase_rows,customers,gross_gbp
+exclude_exact_repeats,391153,4334,8737227.643
+retain_exact_repeats,396340,4334,8761066.653

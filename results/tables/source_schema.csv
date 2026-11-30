@@ -1,0 +1,9 @@
+field,parsed_type,missing_rows,unique_observed,missing_pct_raw
+InvoiceNo,string,0,25900,0
+StockCode,string,0,4070,0
+Description,string,1454,4223,0.268310731138
+Quantity,int64,0,722,0
+InvoiceDate,datetime64[us],0,23260,0
+UnitPrice,float64,0,1630,0
+CustomerID,float64,135080,4372,24.9266943343
+Country,string,0,38,0

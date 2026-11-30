@@ -1,0 +1,7 @@
+feature,available,unavailable,pct_unavailable
+recency_days,4334,0,0
+frequency_invoices,4334,0,0
+gross_gbp,4334,0,0
+sku_breadth,4334,0,0
+campaign_percentage,0,4334,100
+interval_sd_days,1907,2427,55.9990770651

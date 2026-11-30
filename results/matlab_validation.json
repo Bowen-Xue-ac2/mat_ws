@@ -1,0 +1,16 @@
+{
+  "release": "2026a",
+  "toolbox": "Statistics and Machine Learning Toolbox",
+  "customers": 4334,
+  "components": 2,
+  "covariance_type": "full",
+  "maximum_posterior_delta": 2.4424906541753444E-15,
+  "maximum_log_density_delta": 1.4210854715202004E-14,
+  "maximum_sum_to_one_error": 2.2204460492503131E-16,
+  "label_mismatches": 0,
+  "bic_delta": 0,
+  "aic_delta": 0,
+  "matlab_refit_iterations": 2,
+  "matlab_refit_mean_loglikelihood": -2.9703728844618378,
+  "reference_mean_loglikelihood": -2.9703728844618582
+}

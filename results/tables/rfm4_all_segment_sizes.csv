@@ -1,0 +1,3 @@
+segment,hard_customers,hard_share,weighted_customers,weighted_share,mixture_weight,hard_member_mean_max_p,hard_member_p10_max_p,hard_member_median_entropy,hard_member_ambiguous_share
+1,2829,0.652745731426,2831.73446852,0.653376665556,0.653376668167,1,1,0,0
+2,1505,0.347254268574,1502.26553148,0.346623334444,0.346623331833,0.998183077397,0.996958131451,0.0127456844456,0
