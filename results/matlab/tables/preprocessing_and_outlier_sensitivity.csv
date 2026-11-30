@@ -1,0 +1,13 @@
+representation,treatment,k,converged,hard_ari,mean_absolute_posterior_delta,aligned_label_agreement,p95_row_max_posterior_delta
+rfm4_all,log1p_robust,2,True,1,0.00038904078201,,
+rfm4_all,raw_standard,5,True,0.417457866725,,,
+rfm4_all,raw_robust,6,True,0.14101820628,,,
+rfm4_all,exclude_top_1pct_gross_from_fit,2,True,1,8.41695735181e-05,1,0.000450834588912
+rfm4_eligible,log1p_robust,3,True,0.234029634969,,,
+rfm4_eligible,raw_standard,6,True,0.184810636253,,,
+rfm4_eligible,raw_robust,3,True,0.128915967787,,,
+rfm4_eligible,exclude_top_1pct_gross_from_fit,15,True,0.818777239036,0.0315021018753,0.767697954903,0.992999922951
+rfm5_eligible,log1p_robust,4,True,0.174923585965,,,
+rfm5_eligible,raw_standard,4,True,0.208824528383,,,
+rfm5_eligible,raw_robust,3,True,0.240883194757,,,
+rfm5_eligible,exclude_top_1pct_gross_from_fit,5,True,0.776473346908,0.0414084703368,0.900891452543,0.484863332885

@@ -15,6 +15,23 @@ matlab -wait -batch "verify_matlab"
 python -B make_report.py
 ```
 
+The commands above reproduce the [Python-backed study](results/research_report.md).
+For the [MATLAB-backed study](results/matlab/STUDY.md), first generate the same prepared
+snapshots and Python outputs. Then run the commands below with the actual MATLAB installation
+directory. Use a Python version compatible with the MATLAB Engine shipped in that installation.
+
+```powershell
+python -B run_matlab_study.py --matlab-root '<MATLAB installation directory>' --workers 2
+python -B compare_backends.py
+```
+
+The MATLAB version independently fits GMM candidates and selected models, calculates posteriors,
+and refits the temporal and bootstrap models in MATLAB. Both versions share data preparation,
+preprocessing, evaluation, the K-Means reference baseline and visualization. The MATLAB EM
+implementation follows the scikit-learn GaussianMixture algorithm at tag 1.9.1, with MATLAB
+initialization and numerical routines. [Source reference](https://github.com/scikit-learn/scikit-learn/tree/1.9.1/sklearn/mixture) ·
+[Upstream license](matlab/SCIKIT_LEARN_LICENSE)
+
 The original download and its extracted workbook are stored in `data/raw/`. The data-stage checks both SHA-256 digests and the archive member before reading the workbook. For an independent copy, use the download on [UCI dataset 352](https://archive.ics.uci.edu/dataset/352/online+retail), retain the original filenames, and extract the workbook byte-for-byte. See [source details](SOURCE.md).
 
 The Python analysis covers cleaning, feature aggregation, the model grid, profiles, stability, and visuals. The MATLAB script uses Statistics and Machine Learning Toolbox to reproduce probabilities, scores, and an EM refit on the real RFM4 feature matrix. Python process workers run locally. The raw workbook and customer-level tables are regenerated locally. The checked-in results are research reports and aggregate outputs.

@@ -4,4 +4,6 @@
 /results/tables/customer_features.csv
 /results/tables/*_assignments.csv
 /results/tables/*_membership.csv
+/results/matlab/tables/*_assignments.csv
+/results/matlab/tables/*_membership.csv
 __pycache__/

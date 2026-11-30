@@ -34,6 +34,8 @@ BOOTSTRAPS = 30
 RANK = {"bic": (.25, True), "aic": (.10, True), "holdout_loglik": (.25, False),
         "silhouette": (.20, False), "davies_bouldin": (.10, True),
         "calinski_harabasz": (.10, False)}
+PREPARED = RESULTS / "prepared"
+BACKEND_NAME = "scikit-learn"
 
 
 def sample_for(spec, customers):
@@ -287,7 +289,7 @@ def temporal(spec, features, early, late):
 
 def run_temporal():
     assert EARLY <= SNAPSHOT - pd.Timedelta(days=WINDOW_DAYS)
-    early, late = [pd.read_pickle(RESULTS / "prepared" / f"{name}.pkl") for name in ("early", "late")]
+    early, late = [pd.read_pickle(PREPARED / f"{name}.pkl") for name in ("early", "late")]
     assert early.last_purchase.max() < late.first_purchase.min()
     runs = [temporal(spec, features, early, late) for spec, features in SPECS.items()]
     output(pd.DataFrame([row for row, _, _ in runs]), "temporal_validation")
@@ -311,14 +313,14 @@ def kmeans_baseline(spec, sample, features, max_k):
     return rows
 
 
-def run(workers):
-    customers = pd.read_pickle(RESULTS / "prepared" / "customers.pkl")
+def run(workers, initializer=None, initargs=()):
+    customers = pd.read_pickle(PREPARED / "customers.pkl")
     tasks = [(spec, prep, sample_for(spec, customers)[features].to_numpy(dtype=float))
              for (spec, features), prep in product(SPECS.items(), PREPROCESS)]
     if workers == 1:
         results = list(map(sweep, tasks))
     else:
-        with ProcessPoolExecutor(max_workers=workers) as pool:
+        with ProcessPoolExecutor(max_workers=workers, initializer=initializer, initargs=initargs) as pool:
             results = list(pool.map(sweep, tasks))
     grid = pd.DataFrame([row for rows, _ in results for row in rows])
     output(grid, "gmm_grid")
@@ -357,7 +359,7 @@ def run(workers):
                             "covariances": model.covariances_.tolist(), "converged": model.converged_,
                             "iterations": model.n_iter_, "regularization": REG, "seed": SEED},
                            f"{spec}_model")
-                if spec == "rfm4_all":
+                if spec == "rfm4_all" and BACKEND_NAME == "scikit-learn":
                     savemat(RESULTS / "matlab_parity_input.mat", {
                         "X": x, "covariance_type": model.covariance_type,
                         "weights": model.weights_, "means": model.means_, "covariances": model.covariances_,
@@ -404,7 +406,7 @@ def run(workers):
     output(pd.DataFrame(km_rows), "kmeans_baseline")
     write_json(summary, "research_summary")
     write_json({"python": sys.version.split()[0], "numpy": np.__version__, "pandas": pd.__version__,
-                "scipy": scipy.__version__, "scikit_learn": sklearn.__version__,
+                "scipy": scipy.__version__, "scikit_learn": sklearn.__version__, "gmm_backend": BACKEND_NAME,
                 "seed": SEED, "grid_starts": GRID_STARTS, "final_starts": FINAL_STARTS,
                 "bootstrap_replicates": BOOTSTRAPS, "primary_rank_weights": RANK,
                 "grid_k_limits": K_LIMITS}, "model_run_metadata")

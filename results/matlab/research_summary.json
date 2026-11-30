@@ -1,0 +1,36 @@
+{
+  "rfm4_all": {
+    "customers": 4334,
+    "k": 2,
+    "covariance": "full",
+    "ambiguous_max_share": 0.0,
+    "ambiguous_gap_share": 0.0,
+    "median_entropy_nats": -0.0,
+    "median_max_probability": 1.0,
+    "em_iterations": 33,
+    "smallest_hard_segment": 1505
+  },
+  "rfm4_eligible": {
+    "customers": 1907,
+    "k": 15,
+    "covariance": "diag",
+    "ambiguous_max_share": 0.10540115364446775,
+    "ambiguous_gap_share": 0.040377556371263765,
+    "median_entropy_nats": 0.02888231479900662,
+    "median_max_probability": 0.9957483116024171,
+    "em_iterations": 71,
+    "smallest_hard_segment": 24
+  },
+  "rfm5_eligible": {
+    "customers": 1907,
+    "k": 5,
+    "covariance": "tied",
+    "ambiguous_max_share": 0.10644992134242265,
+    "ambiguous_gap_share": 0.048243314105925535,
+    "median_entropy_nats": 0.09967543193978612,
+    "median_max_probability": 0.9807570424546971,
+    "em_iterations": 44,
+    "smallest_hard_segment": 47
+  },
+  "same_cohort_4_vs_5_ari": 0.07360256831105108
+}

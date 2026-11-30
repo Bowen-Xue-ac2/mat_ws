@@ -1,0 +1,4 @@
+representation,k,covariance,earlier_snapshot,later_snapshot,lookback_days,train_n,later_n,shared_customers,converged,early_loglik,later_loglik,later_silhouette,later_davies_bouldin,later_calinski_harabasz,later_min_group,shared_customer_label_change
+rfm4_all,2,full,2011-07-01,2011-12-10,150,2548,3288,1750,True,-2.33735490318,-2.76584665875,0.283659619101,1.21300609613,1669.94100314,1471,0.323428571429
+rfm4_eligible,5,full,2011-07-01,2011-12-10,150,637,1015,432,True,-1.97613468305,-2.16360036947,0.0509802912874,3.60819876121,160.998639631,94,0.555555555556
+rfm5_eligible,5,full,2011-07-01,2011-12-10,150,637,1015,432,True,-3.2098733159,-3.51465794946,0.0303292250088,4.19068933021,119.791301369,95,0.55787037037

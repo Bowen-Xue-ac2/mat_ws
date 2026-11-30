@@ -1,0 +1,4 @@
+representation,customers,python_k,matlab_k,hard_ari,aligned_label_agreement,mean_absolute_posterior_delta,p95_row_max_posterior_delta
+rfm4_all,4334,2,2,1.0,1.0,7.083938721935083e-12,3.4000025017633106e-11
+rfm4_eligible,1907,15,15,1.0,1.0,2.6199976298291263e-13,1.5000001241105565e-11
+rfm5_eligible,1907,5,5,1.0,1.0,4.816345865882261e-05,0.000646275286500003
