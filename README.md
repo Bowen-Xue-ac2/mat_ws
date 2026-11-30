@@ -1,6 +1,6 @@
-# Online Retail empirical study
+# Online Retail Customer Profiling with Extended RFM and GMM
 
-This study uses purchase records to estimate behavioral segments and posterior membership. It contains the empirical analysis code, published reports, figures, and aggregate tables.
+This empirical study uses UCI Online Retail transactions to build customer-level Extended RFM features and estimate Gaussian mixture segments with posterior membership probabilities. The Python and MATLAB versions fit their own GMMs on the same customer snapshots and compare model selection, segment stability, and assignment uncertainty. [Dataset](https://archive.ics.uci.edu/dataset/352/online+retail)
 
 ## Reproduce
 
