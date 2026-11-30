@@ -1,3 +1,34 @@
+**Author words**
+GMM&GM api&bayesianGM&GMM model slection the scikit learn provide the code baseline
+The customer sgementation came from the upstream repo - https://github.com/tuntufye-mwakaje/ecommerce-em-deep-recommendation?utm_source=chatgpt.com
+
+however, upstream still in solid probability
+literacy ref: A Review on Customer Segmentation Methods for Personalized Customer Targeting in E-Commerce Use Cases
+client&cate + kmeans for group + rfm for feature 
+Customer Segmentation Using an Extended RFM Model and Clustering Algorithms in E-Commerce
+which has 6 degree for my feature engineering
+
+Further some more froniter investigation: 
+Efficient Personalization in E-Commerce: Leveraging Universal Customer Representations with Embeddings
+vectorize the customer & matrix for calculating customer behaviors
+
+A Comparative Analysis of LLM-Based Customer Representation Learning Techniques
+they trained model for customer & behavior; what unfortunately, that their data is lab-limited - :(
+
+The Customer Journey as a Source of Information
+the one i think most potential but also most thin - bayesian as the predication model is a good attempt
+
+Uncovering Customer Preference Heterogeneity from Online Reviews via Multi-dimensional Clustering
+pretty practical one - but only for reading ref not even close in 
+
+and one more for hand-typing
+pymc-labs/pymc-marketing
+its not for gmm seg but its the baseline for the model's prediction - they use BG/NBD/gamma-gamma/mixed logit/bayesian blp for investigation
+
+
+
+
+
 # Online Retail Customer Profiling with Extended RFM and GMM
 
 This empirical study uses UCI Online Retail transactions to build customer-level Extended RFM features and estimate Gaussian mixture segments with posterior membership probabilities. The Python and MATLAB versions fit their own GMMs on the same customer snapshots and compare model selection, segment stability, and assignment uncertainty. [Dataset](https://archive.ics.uci.edu/dataset/352/online+retail)
