@@ -1,0 +1,13 @@
+{
+  "release_head_at_validation": "9b93692f1ea120e47a60ec4eac819deafa8cc68c",
+  "model_sha256": {
+    "python/rfm4_all": "40f2ec6f4c63492c02043ee6f48fd360bd94888f32a68371773b1bb42e2a71a9",
+    "matlab/rfm4_all": "05de4fae7e6f1d09ced53982599ac2e7476e3440a18e547d4e60396ce52f3552",
+    "python/rfm4_eligible": "a22055c1881ba1e269b03199aaea23d75fd8bf35f6058511f5ba91ced177c5b0",
+    "matlab/rfm4_eligible": "f1ddc30a6e22f9280c04905e6a40f61d38730e108db9e08b9e0bbde68e62a2cf",
+    "python/rfm5_eligible": "a5e706b42af9d8b3d4415c5d37c6e431a84e994a477fc64e89d9f6a2c05e27b0",
+    "matlab/rfm5_eligible": "f6cb1be71a0fca380b47ca1cc8d5611ed6ab62cb4227336963789cb74c7abde7"
+  },
+  "bootstrap_seed": 352,
+  "matlab_release": "2026a"
+}

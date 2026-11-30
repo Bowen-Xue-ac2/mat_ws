@@ -1,0 +1,12 @@
+{
+  "raw_data_katchers.csv": {
+    "url": "https://raw.githubusercontent.com/msparkDev/ConcurrentBERT-Recommender/aec9050721b66b67dfd4caf42487dcbf8f65d30c/data/raw_data_katchers.csv",
+    "bytes": 68250649,
+    "sha256": "7cdec8c4bd557644cdbf08218dd61615a93032f29a6ec8744de15cef97d76ef9"
+  },
+  "ecb_reference_fx.csv": {
+    "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.KRW+GBP.EUR.SP00.A?startPeriod=2023-04-17&endPeriod=2023-07-18&format=csvdata",
+    "bytes": 29472,
+    "sha256": "c4c2da03fd295231af951bb1c90046bdf8ce0c4a312b8b9c524bb4420459d7d8"
+  }
+}

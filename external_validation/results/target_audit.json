@@ -1,0 +1,19 @@
+{
+  "raw_rows": 165318,
+  "first_paid_timestamp_seoul": "2023-04-19 00:03:00.352000",
+  "last_paid_timestamp_seoul": "2023-07-17 23:53:11.989000",
+  "invalid_or_missing_dates": 540,
+  "exact_duplicate_repeats": 0,
+  "candidate_paid_event_rows": 162570,
+  "min_gbp_per_krw": 0.0005959637505312659,
+  "max_gbp_per_krw": 0.0006249408544619394,
+  "line_value_matches_source_total_share": 1.0,
+  "as_of": "2023-06-18",
+  "feature_start": "2023-04-19",
+  "label_end_exclusive": "2023-07-16",
+  "feature_calendar_days": 60,
+  "outcome_calendar_days": 28,
+  "external_customers": 35960,
+  "isd_eligible_customers": 5806,
+  "status_filter": "Positive paid-event proxy. No status was interpreted without a codebook."
+}

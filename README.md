@@ -33,6 +33,10 @@ its not for gmm seg but its the baseline for the model's prediction - they use B
 
 This empirical study uses UCI Online Retail transactions to build customer-level Extended RFM features and estimate Gaussian mixture segments with posterior membership probabilities. The Python and MATLAB versions fit their own GMMs on the same customer snapshots and compare model selection, segment stability, and assignment uncertainty. [Dataset](https://archive.ics.uci.edu/dataset/352/online+retail)
 
+## External validation on Katcher’s 2023 transactions
+
+The frozen UCI models were tested on 35,960 later customers for 28-day repeat purchases. In the top 10% of customers, 41.3% of the GMM shortlist and 64.2% of the shortlist ranked by historical order count paid again. The overall observed rate was 20.8%. [Report](external_validation/results/REPORT.md) · [Reproduction instructions](external_validation/README.md)
+
 ## Reproduce
 
 Run these commands from this directory using the Python environment versions in [requirements.txt](requirements.txt).
